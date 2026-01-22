@@ -25,3 +25,11 @@ Numpy:Operações matemáticas.
 Como Executar
 Google Colab
 Clique no botão "Open in Colab" no topo deste arquivo para rodar interativamente no navegador.
+
+Se der erro:
+O projeto está hospedado no GitHub e pode ser executado no Google Colab.
+
+1. Acesse o [Google Colab](https://colab.research.google.com).
+2. Vá na aba GitHub.
+3. Digite o repositório: `Danquiell/Teste-Akira`.
+4. Selecione o arquivo `Teste_Akira.ipynb`.
